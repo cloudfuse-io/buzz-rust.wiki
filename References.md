@@ -9,3 +9,6 @@ And of course you should definitively take a look at Apache Arrow!
 
 More specifically, Buzz uses intensively DataFusion, the Rust query engine of the Arrow project:
 - https://github.com/apache/arrow/tree/master/rust/datafusion
+
+Last but not least, have a look at Cloudfuse, the initial donator of Buzz:
+- https://www.cloudfuse.io/
