@@ -1,6 +1,6 @@
 This is a nice drawing describing the current infrastructure of Buzz:
 
-![Current infra](https://user-images.githubusercontent.com/7913347/105522147-29939e00-5cdd-11eb-8a9d-bff3d89ad7b2.png)
+![Current infra](resources/current-infra-2021-01.png)
 
 Design remarks:
 - All the resources run inside a VPC. This allows them to communicate without exposing any endpoint publicly.
